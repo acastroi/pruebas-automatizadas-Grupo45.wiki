@@ -2,23 +2,14 @@
 
 |Escenario                          |Descripción                     |
 |--------------------------------|---------------------------|
-|Escenario 1 | Probando listando de publicaciones, ver detalle con clic en imagen   |
+|Escenario 1 | Probando listado de publicaciones, ver detalle con clic en imagen  |
 |Escenario 2 | Probando listado de publicaciones, ver detalle con clic en texto   |
 |Escenario 3 | Probando detalle de publicación, ver otro detalle con clic en la imagen de otra publicación   |
 |Escenario 4 | Probando detalle de publicación, ver otro detalle con clic en el texto de otra publicación    |
-|Escenario 5 |    |
-|Escenario 6 |    |
-|Escenario 7 |    |
-|Escenario 8 |    |
-|Escenario 9 |    |
-|Escenario 10 |    |
-|Escenario 11 |    |
-|Escenario 12 |    |
-|Escenario 13 |    |
-|Escenario 14 |    |
-|Escenario 15 |    |
-|Escenario 16 |    |
-|Escenario 17 |    |
-|Escenario 18 |    |
-|Escenario 19 |    |
-|Escenario 20 |    |
+|Escenario 5 | Probando funcionalidad Posts, creando una publicación en Draft   |
+|Escenario 6 | Probando funcionalidad Posts, creando una publicación y publicando   |
+|Escenario 7 | Probando funcionalidad Posts, consultando Drafts |
+|Escenario 8 | Probando funcionalidad Buscar publicaciones |
+|Escenario 9 | Probando funcionalidad Buscar publicaciones, ingresando caracteres en mayuscula |
+|Escenario 10 | Probando funcionalidad Buscar publicaciones, ingresando varias palabras |
+|Escenario 11 | Probando funcionalidad Buscar publicaciones, ingresando caracteres especiales |
