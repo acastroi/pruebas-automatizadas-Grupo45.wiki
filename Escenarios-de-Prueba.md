@@ -2,10 +2,10 @@
 
 |Escenario                          |Descripción                     |
 |--------------------------------|---------------------------|
-|Escenario 1 |    |
-|Escenario 2 |    |
-|Escenario 3 |    |
-|Escenario 4 |    |
+|Escenario 1 | Probando listando de publicaciones, ver detalle con clic en imagen   |
+|Escenario 2 | Probando listado de publicaciones, ver detalle con clic en texto   |
+|Escenario 3 | Probando detalle de publicación, ver otro detalle con clic en la imagen de otra publicación   |
+|Escenario 4 | Probando detalle de publicación, ver otro detalle con clic en el texto de otra publicación    |
 |Escenario 5 |    |
 |Escenario 6 |    |
 |Escenario 7 |    |
