@@ -13,3 +13,10 @@
 |Escenario 9 | Probando funcionalidad Buscar publicaciones, ingresando caracteres en mayuscula |
 |Escenario 10 | Probando funcionalidad Buscar publicaciones, ingresando varias palabras |
 |Escenario 11 | Probando funcionalidad Buscar publicaciones, ingresando caracteres especiales |
+|Escenario 12 | Creación de una página |
+|Escenario 13 | Previsualización de una página en PC|
+|Escenario 14 | Previsualización de una página en mobile|
+|Escenario 15 | Previsualización de una página en redes sociales|
+
+
+ 
