@@ -1,7 +1,7 @@
 ## Escenarios de Prueba
 
 |ID Funcionalidad|Escenario                          |Descripción Funcionalidad            |Lenguaje      |E2E|V. Datos |
-|--------------------------------|--------------------------------|---------------------------|--------------------------------|--------------------------------|---------------------------|
+|--------------------------------|-----------------------------------|---------------------------|--------------------------------|--------------------------------|---------------------------|
 |F02|Escenario 1 | Probando listado de publicaciones, ver detalle con clic en imagen  |Cypress |X||
 |F02|Escenario 2 | Probando listado de publicaciones, ver detalle con clic en texto   |Cypress |X||
 |F02|Escenario 3 | Probando detalle de publicación, ver otro detalle con clic en la imagen de otra publicación   |Cypress |X||
