@@ -17,9 +17,9 @@
 |F06|Escenario 13 | Previsualización de una página en PC|Kraken |X|Online|
 |F06|Escenario 14 | Previsualización de una página en mobile|Kraken |X|Online|
 |F06|Escenario 15 | Previsualización de una página en redes sociales|Kraken |X|Online|
-||Escenario 16 | Recuperar contraseña de acceso a ghost sin ingresar nombre de usuario |Kraken |X|Online|
-||Escenario 17 | Recuperar contraseña de acceso a ghost después de varios intentos fallidos |Kraken |X|Online|
-||Escenario 18 | Recuperar contraseña de acceso a ghost con nombre de usuario correcto|Kraken |X|Online|
+|F03|Escenario 16 | Recuperar contraseña de acceso a ghost sin ingresar nombre de usuario |Kraken |X|Online|
+|F03|Escenario 17 | Recuperar contraseña de acceso a ghost después de varios intentos fallidos |Kraken |X|Online|
+|F03|Escenario 18 | Recuperar contraseña de acceso a ghost con nombre de usuario correcto|Kraken |X|Online|
 ||Escenario 19 | | |X||
 ||Escenario 20 | | |X||
 ||Escenario 21 | | |X||
