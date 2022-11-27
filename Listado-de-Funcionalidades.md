@@ -7,4 +7,4 @@
 |F03|Subscribe             |El botón Subscribe de la barra superior de opciones, el botón flotante Subscribe en la esquina inferior derecha y la opción Sign up en la sección pie de página permiten abrir un formulario de subscripción a las publicaciones, donde el usuario solo debe suministrar su nombre y su dirección de correo electrónico.  |
 |F04|Post |La funcionalidad Post permite agregar nuevo contenido y modificar el contenido de las publicaciones existentes al usuario que ingrese al módulo administrador. |
 |F05|Dashboard |La funcionalidad Dashboard permite visualizar de forma gráfica y con datos calculados las estadísticas de acceso al contenido por parte de usuarios interesados. |
-|F06|Creación Page | |
+|F06|Creación Page |La funcionalidad creación Page permite agregar nuevo contenido y modificar el contenido de las publicaciones existentes al usuario que ingrese al módulo administrador. |
